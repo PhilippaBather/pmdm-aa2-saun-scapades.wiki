@@ -2,9 +2,7 @@
 
 ## Guide the infamous and mishievous Saun the Sheep through his missions to complete the game.
 
-<div style="text-align: right">
 ![shaun_jump_up_04](https://github.com/PhilippaBather/pmdm-aa2-saun-scapades/assets/29612943/16fc756b-15c2-4fd3-b9bb-a8865f49a1e7)
-</div>
 
 ### Level 1: Countryside Chaos
 
