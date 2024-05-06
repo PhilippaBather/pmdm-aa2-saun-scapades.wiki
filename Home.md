@@ -11,6 +11,10 @@
 ###### Do not touch the bombs, as death they will cause.
 ###### Fall in the sea at your peril and lose a life.
 
+![bomb_idle](https://github.com/PhilippaBather/pmdm-aa2-saun-scapades/assets/29612943/051f988a-f19f-4ccb-9305-159ed61639b0)
+![explosion_1](https://github.com/PhilippaBather/pmdm-aa2-saun-scapades/assets/29612943/278e43f9-6aa2-4919-b87c-3e02bb25dd44)
+![explosion_2](https://github.com/PhilippaBather/pmdm-aa2-saun-scapades/assets/29612943/987c6d05-d718-4bc4-966f-bd6392791ca2)
+
 ### Level 2: Dystopian Danger
 
 ###### Rescue as many trapped sheep from the exploding bombs.  Failure to do so will result in their lose of life and your lose of points.
@@ -19,6 +23,8 @@
 ###### Do not touch the bombs.
 ###### Nor fall in the sea.
 ###### But do collect the gold coins to increase your points.
+
+![timmy_victory_11](https://github.com/PhilippaBather/pmdm-aa2-saun-scapades/assets/29612943/ade74bf6-27bd-4320-a946-ac5a8b3752db)
 
 ### Settings:
 ###### Choose between three different level times.
