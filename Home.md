@@ -24,6 +24,8 @@
 ###### Nor fall in the sea.
 ###### But do collect the gold coins to increase your points.
 
+![timmy_victory_9](https://github.com/PhilippaBather/pmdm-aa2-saun-scapades/assets/29612943/9f135b20-8875-4fc1-a13c-0d707d2dccdf)
+![timmy_victory_10](https://github.com/PhilippaBather/pmdm-aa2-saun-scapades/assets/29612943/46610f40-b001-40d1-af2e-0f864db3feac)
 ![timmy_victory_11](https://github.com/PhilippaBather/pmdm-aa2-saun-scapades/assets/29612943/ade74bf6-27bd-4320-a946-ac5a8b3752db)
 
 ### Settings:
